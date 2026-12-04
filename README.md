@@ -1,5 +1,7 @@
 # Notus API Examples Monorepo
 
+> **Current API.** New integrations should use the official TypeScript SDK, [`@notus-api/sdk`](https://www.npmjs.com/package/@notus-api/sdk), and the guides at [docs.notus.team](https://docs.notus.team). The `fiat-kyc-nextjs-notus-api` example still calls the older v1 fiat routes (`/fiat/deposit/quote`, `/fiat/withdraw/quote`); the current Pix flow is `POST /api/v2/fiat/quote` followed by `/api/v2/fiat/deposit` or `/api/v2/fiat/withdrawal`, described in [Deposit and withdraw with Pix](https://docs.notus.team/docs/guides/ramp-quickstart). Coding agents can start from [notus.team/SKILL.md](https://notus.team/SKILL.md).
+
 This monorepo contains examples and resources for integrating with the Notus API - a gateway for Web3 account abstraction that makes blockchain development more accessible.
 
 ## 📦 Repository Structure
